@@ -35,3 +35,12 @@ MIN_AGE = only int
 MIN_NAME_SIZE = only int
 MAX_NAME_SIZE = only int
 ```
+## Invitation 
+Invite the bot to your server, you will find a link to it [here](https://discord.com/developers/applications/) 
+Select your bot and go to link generation tab and create it with rights to "application commands" and "bot" 
+Administrator rights only at your own peril and risk
+
+# Bot Raising
+
+Run the bot anywhere on your machine or on a remote server
+Go to your server and in the desired chat for dating, ask the command
